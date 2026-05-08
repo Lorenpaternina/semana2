@@ -1,0 +1,23 @@
+Saber usar la terminal línea de comandos no es solo una habilidad. es una herramienta fundamental en el trabajo diario de un desarrollador. se trata de trabajar mejor, más rápido y con más control.
+Aquí explico por qué es tan importante.
+-Navegación rápida y eficiente: Con comandos como cd, ls o pwd, puedes moverte por la estructura de carpetas mucho más rápido que usando un explorador gráfico.
+No dependes del mouse, Puedes acceder a rutas complejas en segundos, Es clave cuando trabajas en proyectos grandes
+-Organización de archivos y proyectos. La terminal permite crear, mover, renombrar o eliminar archivos fácilmente:
+mkdir = crear carpetas
+mv= mover o renombrar archivos
+rm  eliminar archivos
+Esto es esencial para mantener un proyecto limpio y bien estructurado.
+Muchas herramientas importantes funcionan directamente desde la terminal:
+Git (control de versiones)
+Node.js =ejecución de proyectos
+Docker=contenedores
+gestores de paquetes como npm o pip
+Si no sabemos usar la terminal, nos estamos limitando mucho.
+Podemos automatizar tareas repetitivas: Scripts para ejecutar builds, Procesar archivos en lote
+Ejecutar pruebas. Esto ahorra tiempo y reduce errores humanos. Trabajo en servidores y entornos reales
+Muchos sistemas en producción como servidores Linux no tienen interfaz gráfica, Accedes por SSH
+Gestionas archivos y procesos desde la terminal, Depuras problemas directamente, Mejor comprensión del sistema
+Usar la terminal te ayuda a entender cómo funciona tu sistema operativo.
+Eso nos convierte en un desarrollador más sólido, no solo alguien que usa herramientas
+Saber usar la terminal nos da: Más velocidad Más control Más independencia de herramientas gráficas
+Acceso a herramientas profesionales Un desarrollador que domina la terminal no solo trabaja más rápido, sino que puede resolver problemas que otros ni siquiera saben abordar.

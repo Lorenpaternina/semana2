@@ -1,0 +1,14 @@
+Powershell:
+mkdir semana2
+cd semana2/
+git init
+git status
+ls
+echo 
+cat semana2
+git add
+git commit
+git log
+touch preguntas-semana2.txt
+touch comando-terminal.txt
+touch reflexion-semana2.txt
